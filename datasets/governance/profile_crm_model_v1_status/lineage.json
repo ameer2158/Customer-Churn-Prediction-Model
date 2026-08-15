@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-07-22T08:06:47.986199+00:00",
+  "track": "profile_crm_model_v1",
+  "chain": [
+    "preprocessing_v1",
+    "feature_engineering_v1",
+    "model_training_v1",
+    "threshold_calibration_explainability_v1",
+    "model_hardening_v1_1",
+    "logistic_hyperparameter_tuning_v1_2",
+    "feature_engineering_improvement_v1_3_not_promoted",
+    "imbalance_optimization_v1_3_not_promoted",
+    "profile_crm_model_v1_status_freeze"
+  ],
+  "frozen_candidate": "models/logistic-v1.2/",
+  "immutable_upstream": true
+}

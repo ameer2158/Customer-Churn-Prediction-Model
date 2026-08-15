@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-07-22T08:06:47.986199+00:00",
+  "verified_at": "2026-07-22T08:06:47.986199+00:00",
+  "passed": true,
+  "checks": {
+    "artifacts_exist": true,
+    "model_loads": true,
+    "feature_count": 67,
+    "feature_count_expected": 67,
+    "metrics_match_recompute": true,
+    "v1_3_not_promoted": true,
+    "probability_policy": "native_predict_proba"
+  },
+  "recomputed_test_metrics": {
+    "pr_auc": 0.6816974852754868,
+    "roc_auc": 0.857710516639088,
+    "precision": 0.6787330316742082,
+    "recall": 0.5357142857142857,
+    "f1": 0.5988023952095808,
+    "brier_score": 0.13124315552127097,
+    "log_loss": 0.4000597194687369
+  },
+  "frozen_test_metrics": {
+    "pr_auc": 0.6816974852754868,
+    "roc_auc": 0.857710516639088,
+    "precision": 0.6787330316742082,
+    "recall": 0.5357142857142857,
+    "f1": 0.5988023952095808,
+    "brier_score": 0.13124315552127097,
+    "log_loss": 0.4000597194687369,
+    "confusion_matrix": [
+      [
+        706,
+        71
+      ],
+      [
+        130,
+        150
+      ]
+    ]
+  },
+  "top20_policy": {
+    "top_percent": 0.2,
+    "customers_flagged": 212,
+    "true_positives": 147,
+    "false_positives": 65,
+    "false_negatives": 133,
+    "precision": 0.6933962264150944,
+    "recall": 0.525
+  }
+}

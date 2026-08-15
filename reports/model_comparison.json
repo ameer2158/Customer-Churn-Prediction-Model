@@ -1,0 +1,50 @@
+{
+  "primary_metric": "pr_auc",
+  "ranking_table": [
+    {
+      "rank": 1,
+      "algorithm": "logistic",
+      "validation_pr_auc": 0.6393155373715669,
+      "validation_roc_auc": 0.8364640275892431,
+      "test_pr_auc": 0.6788817685437901,
+      "training_seconds": 0.028661249991273507,
+      "prediction_latency_ms": 0.000990618724294902
+    },
+    {
+      "rank": 2,
+      "algorithm": "random_forest",
+      "validation_pr_auc": 0.6370720000486454,
+      "validation_roc_auc": 0.8286678651355616,
+      "test_pr_auc": 0.6478915396688691,
+      "training_seconds": 0.3269201249931939,
+      "prediction_latency_ms": 0.024285832548411802
+    },
+    {
+      "rank": 3,
+      "algorithm": "xgboost",
+      "validation_pr_auc": 0.6317338643152759,
+      "validation_roc_auc": 0.8254393366841545,
+      "test_pr_auc": 0.6337281778656619,
+      "training_seconds": 0.5245975830184761,
+      "prediction_latency_ms": 0.0037345865630353525
+    },
+    {
+      "rank": 4,
+      "algorithm": "dummy",
+      "validation_pr_auc": 0.26663956565101576,
+      "validation_roc_auc": 0.5020086583263015,
+      "test_pr_auc": 0.25678409510923933,
+      "training_seconds": 0.00036416700459085405,
+      "prediction_latency_ms": 0.00016564239973383856
+    }
+  ],
+  "winner": "logistic",
+  "winner_pros": [
+    "Highest validation pr_auc",
+    "Test PR-AUC=0.6789"
+  ],
+  "winner_cons": [
+    "No hyperparameter tuning in V1",
+    "No SHAP explainability yet"
+  ]
+}

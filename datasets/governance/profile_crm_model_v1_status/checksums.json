@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-07-22T08:06:47.986199+00:00",
+  "files": {
+    "models/logistic-v1.2/model.joblib": "45111ffd21ce7ec83e520d44995816e98dc470554abeab132d50b2ef45c9c36e",
+    "models/logistic-v1.2/inference_contract.json": "08b17ed022a845058e7f4fbbc9f6330eccd4140dc73ff3fdb76e54d863a104fd",
+    "models/logistic-v1.2/metrics.json": "7558b7dba04b72e51018017c08bd144075fa425b9c5f2de90b45272bff9840b1",
+    "datasets/features/churn_features_v1_1/test_features.parquet": "7aac169ae1b4fc2c2601ea45576cb7fbc1f84b4223bd73c74e0f0cdec04c7089",
+    "reports/logistic_tuning_v1_2.md": "aeba9ef321dfe9550d8453086dc1201e7fdefda6d7f2e8ae0cb399e30d22f122",
+    "reports/imbalance_optimization_v1_3.md": "5a3c5a6b9587f19526952595a2c9248a3e3f110853f6bf0988e22db935a979c4",
+    "reports/logistic_v1_2_vs_v1_3.md": "84f4f027b470a74dde789501309785af8789a988f032255d23e1e57d518d6b8d",
+    "research/notebooks/02_preprocessing_pipeline_v1.ipynb": "6f6c323355461fb4f8872add7bed4136c42bb10103d0ce9ec61c079641865ce1",
+    "research/notebooks/03_feature_engineering_v1.ipynb": "4eea0d189a663a4954cc3cfd1e54ae1102ef79df90f34d213db82f093a0a97f8",
+    "research/notebooks/04_model_training_v1.ipynb": "78164aa9b2946ee91e9abac46d27922bf4f6c1ea55c1a0f78aa0bb8b768a987b",
+    "research/notebooks/05_threshold_calibration_explainability_v1.ipynb": "587d8379f6a0bbc3830eeac08fde2968e26fc0a35d6abe09a5d28006d1139f70",
+    "research/notebooks/06_model_hardening_v1_1.ipynb": "1021227c4226344d1d3ee3587888b4cc6d96baa7f606800c6b3f52e24c606b00",
+    "research/notebooks/07_logistic_hyperparameter_tuning_v1_2.ipynb": "374596eb7b2c7f0f62a9075f8e61302ca596a634f0edb5385cf00ed0b51f9128",
+    "research/notebooks/08_feature_engineering_improvement_v1_3.ipynb": "9019fa548d05658834785ab3afd41b1f7471b667f65f0cebbe04fd5a8938eeea",
+    "research/notebooks/09_imbalance_optimization_v1_3.ipynb": "335920c429be076dfb1716c406e02b2b845a079a6d82b40763b96be8ed3da7e4"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "scenarios": [
+    {
+      "scenario": "preprocessed_only",
+      "feature_count": 32,
+      "train_val_pr_auc": 0.6622769319050332
+    },
+    {
+      "scenario": "feature_engineering_v1_full",
+      "feature_count": 78,
+      "train_val_pr_auc": 0.6744957224259309
+    },
+    {
+      "scenario": "cleaned_v1_1",
+      "feature_count": 67,
+      "train_val_pr_auc": 0.6744902427432573
+    },
+    {
+      "scenario": "family_billing",
+      "feature_count": 14,
+      "train_val_pr_auc": 0.6332899307630742
+    },
+    {
+      "scenario": "family_services",
+      "feature_count": 17,
+      "train_val_pr_auc": 0.5663068122897031
+    },
+    {
+      "scenario": "family_other",
+      "feature_count": 10,
+      "train_val_pr_auc": 0.3477185023387046
+    },
+    {
+      "scenario": "family_stability",
+      "feature_count": 6,
+      "train_val_pr_auc": 0.32371239071996943
+    },
+    {
+      "scenario": "family_contract",
+      "feature_count": 4,
+      "train_val_pr_auc": 0.415735450850625
+    },
+    {
+      "scenario": "family_payment",
+      "feature_count": 8,
+      "train_val_pr_auc": 0.4670501930726927
+    },
+    {
+      "scenario": "family_lifecycle",
+      "feature_count": 6,
+      "train_val_pr_auc": 0.4765878428874203
+    }
+  ],
+  "note": "Ablation PR-AUC on train+val (test excluded)."
+}

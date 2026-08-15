@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-07-22T08:06:47.986199+00:00",
+  "source": "models/logistic-v1.2/metrics.json",
+  "verification": "recomputed_from_frozen_model_and_test_features",
+  "match": true,
+  "test_default_threshold_0_5": {
+    "pr_auc": 0.6816974852754868,
+    "roc_auc": 0.857710516639088,
+    "precision": 0.6787330316742082,
+    "recall": 0.5357142857142857,
+    "f1": 0.5988023952095808,
+    "brier_score": 0.13124315552127097,
+    "log_loss": 0.4000597194687369,
+    "confusion_matrix": [
+      [
+        706,
+        71
+      ],
+      [
+        130,
+        150
+      ]
+    ]
+  },
+  "top_percent_20": {
+    "top_percent": 0.2,
+    "customers_flagged": 212,
+    "true_positives": 147,
+    "false_positives": 65,
+    "false_negatives": 133,
+    "precision": 0.6933962264150944,
+    "recall": 0.525
+  },
+  "cv_best": {
+    "mean_pr_auc": 0.6711061836371799,
+    "std_pr_auc": 0.010010613268615909
+  },
+  "recomputed": {
+    "pr_auc": 0.6816974852754868,
+    "roc_auc": 0.857710516639088,
+    "precision": 0.6787330316742082,
+    "recall": 0.5357142857142857,
+    "f1": 0.5988023952095808,
+    "brier_score": 0.13124315552127097,
+    "log_loss": 0.4000597194687369
+  }
+}

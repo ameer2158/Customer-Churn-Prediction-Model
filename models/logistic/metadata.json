@@ -1,0 +1,17 @@
+{
+  "algorithm": "logistic",
+  "display_name": "Logistic Regression",
+  "platform_version": "model-training-v1.0.0",
+  "feature_set_version": "churn-features-v1.0.0",
+  "preprocessing_version": "preprocessing-v1.0.0",
+  "random_state": 42,
+  "calibration": "none",
+  "hyperparameters": {
+    "max_iter": 1000,
+    "class_weight": "balanced",
+    "C": 1.0,
+    "solver": "lbfgs",
+    "use_standard_scaler": true
+  },
+  "training_seconds": 0.028661249991273507
+}

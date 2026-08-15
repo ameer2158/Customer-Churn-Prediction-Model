@@ -1,0 +1,21 @@
+# Secondary convenience pin list for notebooks / ad-hoc installs.
+# Source of truth for package dependencies and CLI entrypoints:
+#   pyproject.toml
+# Prefer:
+#   pip install -e ".[dev]"
+#
+# This file intentionally does not duplicate the full FastAPI/OpenAI/XGBoost
+# platform dependency set. Keeping it minimal avoids drift with pyproject.toml.
+
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+pyarrow>=14
+scikit-learn>=1.4
+joblib>=1.3
+shap>=0.45
+pytest>=8.0
+ipykernel>=6.29
+jupyter>=1.0

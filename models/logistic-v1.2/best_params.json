@@ -1,0 +1,11 @@
+{
+  "best_params": {
+    "scale__scale_mode": "continuous",
+    "clf__penalty": "elasticnet",
+    "clf__C": 0.1,
+    "clf__solver": "saga",
+    "clf__class_weight": null,
+    "clf__l1_ratio": 0.75
+  },
+  "best_cv_pr_auc": 0.6711061836371799
+}

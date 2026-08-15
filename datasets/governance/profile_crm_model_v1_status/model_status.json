@@ -1,0 +1,82 @@
+{
+  "track_id": "profile_crm_model_v1",
+  "display_name": "Profile / CRM Model V1",
+  "domain": "IBM Telco Customer Churn",
+  "dataset": "IBM Telco Customer Churn (preprocessed V1 \u2192 churn-features-v1.1.0)",
+  "signal_type": "profile_crm_subscription_billing",
+  "model_version": "logistic-v1.2",
+  "scientific_status": "RESEARCH_COMPLETE",
+  "governance_status": "STATUS_NOTE_ONLY_NOT_EQUIVALENT_TO_BEHAVIOR_V2_REGISTRY",
+  "promotion_decision": "KEEP_LOGISTIC_V1_2",
+  "algorithm": "elasticnet_logistic_regression",
+  "feature_contract": "churn-features-v1.1.0",
+  "feature_count": 67,
+  "nonzero_coefficients_approx": 29,
+  "probability_policy": "native",
+  "primary_metric": "pr_auc",
+  "test_metrics": {
+    "pr_auc": 0.6816974852754868,
+    "roc_auc": 0.857710516639088,
+    "precision": 0.6787330316742082,
+    "recall": 0.5357142857142857,
+    "f1": 0.5988023952095808,
+    "brier_score": 0.13124315552127097,
+    "log_loss": 0.4000597194687369,
+    "confusion_matrix": [
+      [
+        706,
+        71
+      ],
+      [
+        130,
+        150
+      ]
+    ],
+    "n_test": 1057,
+    "churn_rate": 0.26490066225165565,
+    "top20_precision": 0.6933962264150944,
+    "top20_recall": 0.525
+  },
+  "cv_metrics": {
+    "mean_pr_auc": 0.6711061836371799,
+    "std_pr_auc": 0.010010613268615909
+  },
+  "hyperparameters": {
+    "scale__scale_mode": "continuous",
+    "clf__penalty": "elasticnet",
+    "clf__C": 0.1,
+    "clf__solver": "saga",
+    "clf__class_weight": null,
+    "clf__l1_ratio": 0.75
+  },
+  "intended_use": [
+    "Offline churn risk ranking for Telco-like CRM/profile attributes",
+    "Capacity-aware top-k outreach research on IBM Telco holdout"
+  ],
+  "non_intended_use": [
+    "Direct comparison or fusion with Behavior Model V2 / KKBox",
+    "Claiming production-governance parity with Behavior V2",
+    "Causal claims about retention interventions"
+  ],
+  "upstream_paths": {
+    "model": "models/logistic-v1.2/model.joblib",
+    "contract": "models/logistic-v1.2/inference_contract.json",
+    "metrics": "models/logistic-v1.2/metrics.json",
+    "features_test": "datasets/features/churn_features_v1_1/test_features.parquet",
+    "report_tuning": "reports/logistic_tuning_v1_2.md",
+    "report_imbalance": "reports/imbalance_optimization_v1_3.md",
+    "report_v12_v13": "reports/logistic_v1_2_vs_v1_3.md"
+  },
+  "notebooks": [
+    "02_*",
+    "03_*",
+    "04_*",
+    "05_*",
+    "06_*",
+    "07_*",
+    "08_*",
+    "09_*"
+  ],
+  "created_at": "2026-07-22T08:06:47.986199+00:00",
+  "verified_at": "2026-07-22T08:06:47.986199+00:00"
+}

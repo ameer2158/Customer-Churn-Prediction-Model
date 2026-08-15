@@ -1,0 +1,13 @@
+{
+  "algorithm": "dummy",
+  "display_name": "Dummy Classifier",
+  "platform_version": "model-training-v1.0.0",
+  "feature_set_version": "churn-features-v1.0.0",
+  "preprocessing_version": "preprocessing-v1.0.0",
+  "random_state": 42,
+  "calibration": "none",
+  "hyperparameters": {
+    "strategy": "stratified"
+  },
+  "training_seconds": 0.00036416700459085405
+}

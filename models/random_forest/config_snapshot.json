@@ -1,0 +1,13 @@
+{
+  "algorithm": "random_forest",
+  "display_name": "Random Forest",
+  "calibration": "none",
+  "random_state": 42,
+  "hyperparameters": {
+    "n_estimators": 300,
+    "max_depth": 12,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced",
+    "n_jobs": -1
+  }
+}

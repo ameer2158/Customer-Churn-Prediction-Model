@@ -1,0 +1,9 @@
+{
+  "algorithm": "dummy",
+  "display_name": "Dummy Classifier",
+  "calibration": "none",
+  "random_state": 42,
+  "hyperparameters": {
+    "strategy": "stratified"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-07-22T08:06:47.986199+00:00",
+  "artifacts": [
+    {
+      "role": "model",
+      "path": "models/logistic-v1.2/model.joblib",
+      "exists": true,
+      "sha256": "45111ffd21ce7ec83e520d44995816e98dc470554abeab132d50b2ef45c9c36e"
+    },
+    {
+      "role": "contract",
+      "path": "models/logistic-v1.2/inference_contract.json",
+      "exists": true,
+      "sha256": "08b17ed022a845058e7f4fbbc9f6330eccd4140dc73ff3fdb76e54d863a104fd"
+    },
+    {
+      "role": "metrics",
+      "path": "models/logistic-v1.2/metrics.json",
+      "exists": true,
+      "sha256": "7558b7dba04b72e51018017c08bd144075fa425b9c5f2de90b45272bff9840b1"
+    },
+    {
+      "role": "features_test",
+      "path": "datasets/features/churn_features_v1_1/test_features.parquet",
+      "exists": true,
+      "sha256": "7aac169ae1b4fc2c2601ea45576cb7fbc1f84b4223bd73c74e0f0cdec04c7089"
+    },
+    {
+      "role": "report_tuning",
+      "path": "reports/logistic_tuning_v1_2.md",
+      "exists": true,
+      "sha256": "aeba9ef321dfe9550d8453086dc1201e7fdefda6d7f2e8ae0cb399e30d22f122"
+    },
+    {
+      "role": "report_imbalance",
+      "path": "reports/imbalance_optimization_v1_3.md",
+      "exists": true,
+      "sha256": "5a3c5a6b9587f19526952595a2c9248a3e3f110853f6bf0988e22db935a979c4"
+    },
+    {
+      "role": "report_v12_v13",
+      "path": "reports/logistic_v1_2_vs_v1_3.md",
+      "exists": true,
+      "sha256": "84f4f027b470a74dde789501309785af8789a988f032255d23e1e57d518d6b8d"
+    },
+    {
+      "role": "notebook",
+      "path": "research/notebooks/02_preprocessing_pipeline_v1.ipynb",
+      "exists": true
+    },
+    {
+      "role": "notebook",
+      "path": "research/notebooks/03_feature_engineering_v1.ipynb",
+      "exists": true
+    },
+    {
+      "role": "notebook",
+      "path": "research/notebooks/04_model_training_v1.ipynb",
+      "exists": true
+    },
+    {
+      "role": "notebook",
+      "path": "research/notebooks/05_threshold_calibration_explainability_v1.ipynb",
+      "exists": true
+    },
+    {
+      "role": "notebook",
+      "path": "research/notebooks/06_model_hardening_v1_1.ipynb",
+      "exists": true
+    },
+    {
+      "role": "notebook",
+      "path": "research/notebooks/07_logistic_hyperparameter_tuning_v1_2.ipynb",
+      "exists": true
+    },
+    {
+      "role": "notebook",
+      "path": "research/notebooks/08_feature_engineering_improvement_v1_3.ipynb",
+      "exists": true
+    },
+    {
+      "role": "notebook",
+      "path": "research/notebooks/09_imbalance_optimization_v1_3.ipynb",
+      "exists": true
+    }
+  ]
+}

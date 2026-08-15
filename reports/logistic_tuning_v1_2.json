@@ -1,0 +1,105 @@
+{
+  "version": "logistic-tuning-v1.2.0",
+  "search_space": {
+    "total_valid_candidates": 864,
+    "scale_modes": 2,
+    "C_values": 9,
+    "class_weight_options": 6
+  },
+  "candidate_count": 864,
+  "best_candidate": {
+    "candidate_id": 471,
+    "penalty": "elasticnet",
+    "C": 0.1,
+    "solver": "saga",
+    "class_weight": NaN,
+    "scale_mode": "continuous",
+    "mean_pr_auc": 0.6711061836371799,
+    "std_pr_auc": 0.010010613268615909,
+    "mean_roc_auc": 0.848546748038609,
+    "mean_recall": 0.5229609348649882,
+    "mean_precision": 0.6669165255709473,
+    "mean_f1": 0.5858794974223599,
+    "mean_balanced_accuracy": 0.7141752910957478,
+    "mean_fit_time": 3.846623754501343,
+    "mean_score_time": 0.022414779663085936,
+    "fold_pr_auc": [
+      0.6847615008591308,
+      0.6540017126291279,
+      0.6755311969900879,
+      0.6696246797369976,
+      0.6716118279705547
+    ],
+    "l1_ratio": 0.75,
+    "rank_pr_auc": 1,
+    "nonzero_coefficients": 29.0,
+    "coefficient_l1_norm": 4.991344234379685
+  },
+  "selection": {
+    "baseline_mean_pr_auc": 0.6673642690615205,
+    "baseline_std_pr_auc": 0.011089652206833698,
+    "candidate_mean_pr_auc": 0.6711061836371799,
+    "candidate_std_pr_auc": 0.010010613268615909,
+    "absolute_gain": 0.003741914575659422,
+    "min_required_gain": 0.003,
+    "std_acceptable": true,
+    "promoted": true,
+    "decision": "promote_v1_2",
+    "rationale": "CV PR-AUC gain 0.0037 meets threshold 0.003; std acceptable."
+  },
+  "comparison": {
+    "baseline_model": "logistic-v1.1",
+    "candidate_model": "logistic-v1.2",
+    "cv_mean_pr_auc": {
+      "baseline": 0.6673642690615205,
+      "tuned": 0.6711061836371799,
+      "verdict": "improved"
+    },
+    "cv_std_pr_auc": {
+      "baseline": 0.011089652206833698,
+      "tuned": 0.010010613268615909,
+      "verdict": "improved"
+    },
+    "test_pr_auc": {
+      "baseline": 0.6795503797952996,
+      "tuned": 0.6816974852754868,
+      "verdict": "improved"
+    },
+    "top20_recall": {
+      "baseline": 0.5178571428571429,
+      "tuned": 0.525,
+      "verdict": "improved"
+    },
+    "top20_precision": {
+      "baseline": 0.6839622641509434,
+      "tuned": 0.6933962264150944,
+      "verdict": "improved"
+    },
+    "top20": {
+      "baseline": {
+        "top_percent": 0.2,
+        "customers_flagged": 212,
+        "true_positives": 145,
+        "false_positives": 67,
+        "false_negatives": 135,
+        "precision": 0.6839622641509434,
+        "recall": 0.5178571428571429
+      },
+      "tuned": {
+        "top_percent": 0.2,
+        "customers_flagged": 212,
+        "true_positives": 147,
+        "false_positives": 65,
+        "false_negatives": 133,
+        "precision": 0.6933962264150944,
+        "recall": 0.525
+      }
+    }
+  },
+  "calibration": {
+    "selected_method": "native"
+  },
+  "recommendation": "Promote logistic-v1.2 as production candidate.",
+  "output_dir": "<project-root>/models/logistic-v1.2",
+  "created_at": "2026-07-18T17:02:37.907864+00:00"
+}

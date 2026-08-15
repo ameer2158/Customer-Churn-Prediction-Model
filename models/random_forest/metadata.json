@@ -1,0 +1,17 @@
+{
+  "algorithm": "random_forest",
+  "display_name": "Random Forest",
+  "platform_version": "model-training-v1.0.0",
+  "feature_set_version": "churn-features-v1.0.0",
+  "preprocessing_version": "preprocessing-v1.0.0",
+  "random_state": 42,
+  "calibration": "none",
+  "hyperparameters": {
+    "n_estimators": 300,
+    "max_depth": 12,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced",
+    "n_jobs": -1
+  },
+  "training_seconds": 0.3269201249931939
+}

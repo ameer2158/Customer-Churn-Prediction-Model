@@ -1,0 +1,1002 @@
+{
+  "version": "explainability-v1.0.0",
+  "model_version": "model-training-v1.0.0",
+  "feature_set_version": "churn-features-v1.0.0",
+  "coefficients": [
+    {
+      "feature": "tenure",
+      "coefficient": -0.4683815518830395,
+      "sign": "negative",
+      "abs_coefficient": 0.4683815518830395,
+      "odds_ratio": 0.626014621026117,
+      "readable_label": "tenure",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "monthly_charges",
+      "coefficient": -0.8374900992639825,
+      "sign": "negative",
+      "abs_coefficient": 0.8374900992639825,
+      "odds_ratio": 0.43279543493012584,
+      "readable_label": "monthly charges",
+      "family": "billing"
+    },
+    {
+      "feature": "total_charges",
+      "coefficient": 0.14868821149257766,
+      "sign": "positive",
+      "abs_coefficient": 0.14868821149257766,
+      "odds_ratio": 1.1603111611200256,
+      "readable_label": "total charges",
+      "family": "billing"
+    },
+    {
+      "feature": "total_charges_was_missing",
+      "coefficient": -0.14131745256343575,
+      "sign": "negative",
+      "abs_coefficient": 0.14131745256343575,
+      "odds_ratio": 0.8682136512962184,
+      "readable_label": "total charges was missing",
+      "family": "billing"
+    },
+    {
+      "feature": "has_internet_service",
+      "coefficient": 0.22007679647629033,
+      "sign": "positive",
+      "abs_coefficient": 0.22007679647629033,
+      "odds_ratio": 1.246172428564064,
+      "readable_label": "has internet service",
+      "family": "internet_services"
+    },
+    {
+      "feature": "online_security_enabled",
+      "coefficient": 0.03682938073937686,
+      "sign": "positive",
+      "abs_coefficient": 0.03682938073937686,
+      "odds_ratio": 1.0375159855254343,
+      "readable_label": "online security enabled",
+      "family": "addons"
+    },
+    {
+      "feature": "online_backup_enabled",
+      "coefficient": -0.0024673743665600016,
+      "sign": "negative",
+      "abs_coefficient": 0.0024673743665600016,
+      "odds_ratio": 0.9975356670995796,
+      "readable_label": "online backup enabled",
+      "family": "other"
+    },
+    {
+      "feature": "device_protection_enabled",
+      "coefficient": 0.07917635572065583,
+      "sign": "positive",
+      "abs_coefficient": 0.07917635572065583,
+      "odds_ratio": 1.082395191823422,
+      "readable_label": "device protection enabled",
+      "family": "other"
+    },
+    {
+      "feature": "tech_support_enabled",
+      "coefficient": 0.012653948234101507,
+      "sign": "positive",
+      "abs_coefficient": 0.012653948234101507,
+      "odds_ratio": 1.0127343482048385,
+      "readable_label": "tech support enabled",
+      "family": "addons"
+    },
+    {
+      "feature": "streaming_tv_enabled",
+      "coefficient": 0.2536025636215502,
+      "sign": "positive",
+      "abs_coefficient": 0.2536025636215502,
+      "odds_ratio": 1.2886595422972307,
+      "readable_label": "streaming tv enabled",
+      "family": "addons"
+    },
+    {
+      "feature": "streaming_movies_enabled",
+      "coefficient": 0.2711646411590085,
+      "sign": "positive",
+      "abs_coefficient": 0.2711646411590085,
+      "odds_ratio": 1.3114909780051078,
+      "readable_label": "streaming movies enabled",
+      "family": "addons"
+    },
+    {
+      "feature": "partner_No",
+      "coefficient": -0.022549332616810212,
+      "sign": "negative",
+      "abs_coefficient": 0.022549332616810212,
+      "odds_ratio": 0.9777030033559767,
+      "readable_label": "partner: No (one-hot indicator)",
+      "family": "household"
+    },
+    {
+      "feature": "partner_Yes",
+      "coefficient": 0.022549332616810212,
+      "sign": "positive",
+      "abs_coefficient": 0.022549332616810212,
+      "odds_ratio": 1.0228054905912005,
+      "readable_label": "partner: Yes (one-hot indicator)",
+      "family": "household"
+    },
+    {
+      "feature": "dependents_No",
+      "coefficient": 0.026541150884368835,
+      "sign": "positive",
+      "abs_coefficient": 0.026541150884368835,
+      "odds_ratio": 1.0268965040915219,
+      "readable_label": "dependents: No (one-hot indicator)",
+      "family": "household"
+    },
+    {
+      "feature": "dependents_Yes",
+      "coefficient": -0.026541150884369327,
+      "sign": "negative",
+      "abs_coefficient": 0.026541150884369327,
+      "odds_ratio": 0.9738079699518334,
+      "readable_label": "dependents: Yes (one-hot indicator)",
+      "family": "household"
+    },
+    {
+      "feature": "phone_service_No",
+      "coefficient": -0.017305851038381823,
+      "sign": "negative",
+      "abs_coefficient": 0.017305851038381823,
+      "odds_ratio": 0.9828430350974158,
+      "readable_label": "phone service No",
+      "family": "other"
+    },
+    {
+      "feature": "phone_service_Yes",
+      "coefficient": 0.01730585103838216,
+      "sign": "positive",
+      "abs_coefficient": 0.01730585103838216,
+      "odds_ratio": 1.0174564648574673,
+      "readable_label": "phone service Yes",
+      "family": "other"
+    },
+    {
+      "feature": "multiple_lines_No",
+      "coefficient": -0.09691117019975495,
+      "sign": "negative",
+      "abs_coefficient": 0.09691117019975495,
+      "odds_ratio": 0.9076366277327559,
+      "readable_label": "multiple lines No",
+      "family": "other"
+    },
+    {
+      "feature": "multiple_lines_No phone service",
+      "coefficient": -0.017305851038381823,
+      "sign": "negative",
+      "abs_coefficient": 0.017305851038381823,
+      "odds_ratio": 0.9828430350974158,
+      "readable_label": "multiple lines No phone service",
+      "family": "other"
+    },
+    {
+      "feature": "multiple_lines_Yes",
+      "coefficient": 0.1082811733124626,
+      "sign": "positive",
+      "abs_coefficient": 0.1082811733124626,
+      "odds_ratio": 1.1143610299228408,
+      "readable_label": "multiple lines Yes",
+      "family": "other"
+    },
+    {
+      "feature": "internet_service_DSL",
+      "coefficient": -0.1631524427881308,
+      "sign": "negative",
+      "abs_coefficient": 0.1631524427881308,
+      "odds_ratio": 0.8494616842362968,
+      "readable_label": "internet service DSL",
+      "family": "internet_services"
+    },
+    {
+      "feature": "internet_service_Fiber optic",
+      "coefficient": 0.33953322212809917,
+      "sign": "positive",
+      "abs_coefficient": 0.33953322212809917,
+      "odds_ratio": 1.4042919451494282,
+      "readable_label": "internet service Fiber optic",
+      "family": "internet_services"
+    },
+    {
+      "feature": "internet_service_No",
+      "coefficient": -0.2200767964762927,
+      "sign": "negative",
+      "abs_coefficient": 0.2200767964762927,
+      "odds_ratio": 0.8024571697130828,
+      "readable_label": "internet service No",
+      "family": "internet_services"
+    },
+    {
+      "feature": "contract_Month-to-month",
+      "coefficient": 0.14572346854838245,
+      "sign": "positive",
+      "abs_coefficient": 0.14572346854838245,
+      "odds_ratio": 1.1568762311502203,
+      "readable_label": "contract: Month-to-month (one-hot indicator)",
+      "family": "contract"
+    },
+    {
+      "feature": "contract_One year",
+      "coefficient": -0.03708769525399602,
+      "sign": "negative",
+      "abs_coefficient": 0.03708769525399602,
+      "odds_ratio": 0.963591629231041,
+      "readable_label": "contract: One year (one-hot indicator)",
+      "family": "contract"
+    },
+    {
+      "feature": "contract_Two year",
+      "coefficient": -0.1339472594652803,
+      "sign": "negative",
+      "abs_coefficient": 0.1339472594652803,
+      "odds_ratio": 0.8746361921673873,
+      "readable_label": "contract: Two year (one-hot indicator)",
+      "family": "contract"
+    },
+    {
+      "feature": "paperless_billing_No",
+      "coefficient": -0.08571066198867498,
+      "sign": "negative",
+      "abs_coefficient": 0.08571066198867498,
+      "odds_ratio": 0.9178597645228019,
+      "readable_label": "paperless billing No",
+      "family": "billing"
+    },
+    {
+      "feature": "paperless_billing_Yes",
+      "coefficient": 0.08571066198867698,
+      "sign": "positive",
+      "abs_coefficient": 0.08571066198867698,
+      "odds_ratio": 1.0894910515223477,
+      "readable_label": "paperless billing Yes",
+      "family": "billing"
+    },
+    {
+      "feature": "payment_method_Bank transfer (automatic)",
+      "coefficient": -0.018617238701842793,
+      "sign": "negative",
+      "abs_coefficient": 0.018617238701842793,
+      "odds_ratio": 0.9815549916128298,
+      "readable_label": "payment method Bank transfer (automatic)",
+      "family": "payment"
+    },
+    {
+      "feature": "payment_method_Credit card (automatic)",
+      "coefficient": 0.009764115603029932,
+      "sign": "positive",
+      "abs_coefficient": 0.009764115603029932,
+      "odds_ratio": 1.009811940107714,
+      "readable_label": "payment method Credit card (automatic)",
+      "family": "payment"
+    },
+    {
+      "feature": "payment_method_Electronic check",
+      "coefficient": 0.06706523315664337,
+      "sign": "positive",
+      "abs_coefficient": 0.06706523315664337,
+      "odds_ratio": 1.0693652339691966,
+      "readable_label": "payment method Electronic check",
+      "family": "payment"
+    },
+    {
+      "feature": "payment_method_Mailed check",
+      "coefficient": -0.06667374234187759,
+      "sign": "negative",
+      "abs_coefficient": 0.06667374234187759,
+      "odds_ratio": 0.9355003657114522,
+      "readable_label": "payment method Mailed check",
+      "family": "payment"
+    },
+    {
+      "feature": "is_new_customer",
+      "coefficient": -0.25398559961605055,
+      "sign": "negative",
+      "abs_coefficient": 0.25398559961605055,
+      "odds_ratio": 0.7757029723866803,
+      "readable_label": "Customer is in the first six months of tenure",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "is_early_stage_customer",
+      "coefficient": 0.10656342200265599,
+      "sign": "positive",
+      "abs_coefficient": 0.10656342200265599,
+      "odds_ratio": 1.1124484779187243,
+      "readable_label": "Customer is in early lifecycle stage",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "is_established_customer",
+      "coefficient": -0.004272724593860715,
+      "sign": "negative",
+      "abs_coefficient": 0.004272724593860715,
+      "odds_ratio": 0.9957363905071402,
+      "readable_label": "Customer is an established tenure cohort",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "is_loyal_customer",
+      "coefficient": 0.15879756852035634,
+      "sign": "positive",
+      "abs_coefficient": 0.15879756852035634,
+      "odds_ratio": 1.1721006525942355,
+      "readable_label": "Customer is in loyal/long tenure cohort",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "tenure_bucket",
+      "coefficient": 0.22552589700286693,
+      "sign": "positive",
+      "abs_coefficient": 0.22552589700286693,
+      "odds_ratio": 1.2529814821612735,
+      "readable_label": "tenure bucket",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "tenure_log",
+      "coefficient": 0.0391424600591451,
+      "sign": "positive",
+      "abs_coefficient": 0.0391424600591451,
+      "odds_ratio": 1.0399186199662596,
+      "readable_label": "tenure log",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "is_month_to_month",
+      "coefficient": 0.14572346854838245,
+      "sign": "positive",
+      "abs_coefficient": 0.14572346854838245,
+      "odds_ratio": 1.1568762311502203,
+      "readable_label": "Month-to-month contract (model association)",
+      "family": "other"
+    },
+    {
+      "feature": "is_one_year_contract",
+      "coefficient": -0.03708769525399602,
+      "sign": "negative",
+      "abs_coefficient": 0.03708769525399602,
+      "odds_ratio": 0.963591629231041,
+      "readable_label": "is one year contract",
+      "family": "contract"
+    },
+    {
+      "feature": "is_two_year_contract",
+      "coefficient": -0.1339472594652803,
+      "sign": "negative",
+      "abs_coefficient": 0.1339472594652803,
+      "odds_ratio": 0.8746361921673873,
+      "readable_label": "is two year contract",
+      "family": "contract"
+    },
+    {
+      "feature": "is_long_term_contract",
+      "coefficient": -0.1339472594652803,
+      "sign": "negative",
+      "abs_coefficient": 0.1339472594652803,
+      "odds_ratio": 0.8746361921673873,
+      "readable_label": "is long term contract",
+      "family": "contract"
+    },
+    {
+      "feature": "contract_commitment_score",
+      "coefficient": -0.15546867892562746,
+      "sign": "negative",
+      "abs_coefficient": 0.15546867892562746,
+      "odds_ratio": 0.8560138877836978,
+      "readable_label": "contract: commitment score (one-hot indicator)",
+      "family": "contract"
+    },
+    {
+      "feature": "is_automatic_payment",
+      "coefficient": -0.007385923662553097,
+      "sign": "negative",
+      "abs_coefficient": 0.007385923662553097,
+      "odds_ratio": 0.9926412852427787,
+      "readable_label": "is automatic payment",
+      "family": "payment"
+    },
+    {
+      "feature": "is_electronic_check",
+      "coefficient": 0.06706523315664337,
+      "sign": "positive",
+      "abs_coefficient": 0.06706523315664337,
+      "odds_ratio": 1.0693652339691966,
+      "readable_label": "Electronic check payment method (model association)",
+      "family": "payment"
+    },
+    {
+      "feature": "payment_friction_score",
+      "coefficient": 0.04052591445469786,
+      "sign": "positive",
+      "abs_coefficient": 0.04052591445469786,
+      "odds_ratio": 1.041358295585229,
+      "readable_label": "payment friction score",
+      "family": "payment"
+    },
+    {
+      "feature": "monthly_charge_bucket",
+      "coefficient": -0.06457971633522024,
+      "sign": "negative",
+      "abs_coefficient": 0.06457971633522024,
+      "odds_ratio": 0.9374613802976826,
+      "readable_label": "monthly charge bucket",
+      "family": "billing"
+    },
+    {
+      "feature": "monthly_charge_percentile",
+      "coefficient": 0.2341690652703245,
+      "sign": "positive",
+      "abs_coefficient": 0.2341690652703245,
+      "odds_ratio": 1.2638581486658815,
+      "readable_label": "monthly charge percentile",
+      "family": "billing"
+    },
+    {
+      "feature": "total_charge_per_tenure",
+      "coefficient": 0.002994635135991859,
+      "sign": "positive",
+      "abs_coefficient": 0.002994635135991859,
+      "odds_ratio": 1.0029991235350448,
+      "readable_label": "total charge per tenure",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "high_charge_new_customer",
+      "coefficient": -0.006886847993796301,
+      "sign": "negative",
+      "abs_coefficient": 0.006886847993796301,
+      "odds_ratio": 0.993136811998435,
+      "readable_label": "high charge new customer",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "high_charge_month_to_month",
+      "coefficient": -0.047344891283644976,
+      "sign": "negative",
+      "abs_coefficient": 0.047344891283644976,
+      "odds_ratio": 0.9537583979009305,
+      "readable_label": "high charge month to month",
+      "family": "billing"
+    },
+    {
+      "feature": "monthly_charge_to_total_charge_ratio",
+      "coefficient": 0.33300180756260744,
+      "sign": "positive",
+      "abs_coefficient": 0.33300180756260744,
+      "odds_ratio": 1.3951498202881714,
+      "readable_label": "monthly charge to total charge ratio",
+      "family": "billing"
+    },
+    {
+      "feature": "addon_count",
+      "coefficient": 0.1691486033168777,
+      "sign": "positive",
+      "abs_coefficient": 0.1691486033168777,
+      "odds_ratio": 1.1842961161792733,
+      "readable_label": "addon count",
+      "family": "addons"
+    },
+    {
+      "feature": "addon_adoption_ratio",
+      "coefficient": 0.1691486033168777,
+      "sign": "positive",
+      "abs_coefficient": 0.1691486033168777,
+      "odds_ratio": 1.1842961161792733,
+      "readable_label": "addon adoption ratio",
+      "family": "addons"
+    },
+    {
+      "feature": "has_no_addons",
+      "coefficient": 0.1823660827976476,
+      "sign": "positive",
+      "abs_coefficient": 0.1823660827976476,
+      "odds_ratio": 1.2000534323939882,
+      "readable_label": "has no addons",
+      "family": "addons"
+    },
+    {
+      "feature": "has_single_addon",
+      "coefficient": 0.07721082996791732,
+      "sign": "positive",
+      "abs_coefficient": 0.07721082996791732,
+      "odds_ratio": 1.0802698056341464,
+      "readable_label": "has single addon",
+      "family": "addons"
+    },
+    {
+      "feature": "has_many_addons",
+      "coefficient": -0.15047638624159682,
+      "sign": "negative",
+      "abs_coefficient": 0.15047638624159682,
+      "odds_ratio": 0.8602980446377406,
+      "readable_label": "has many addons",
+      "family": "addons"
+    },
+    {
+      "feature": "is_fully_bundled",
+      "coefficient": -0.07099681327391727,
+      "sign": "negative",
+      "abs_coefficient": 0.07099681327391727,
+      "odds_ratio": 0.9314648604462284,
+      "readable_label": "is fully bundled",
+      "family": "other"
+    },
+    {
+      "feature": "missing_security_support_count",
+      "coefficient": -0.030044865874603005,
+      "sign": "negative",
+      "abs_coefficient": 0.030044865874603005,
+      "odds_ratio": 0.9704019946376039,
+      "readable_label": "missing security support count",
+      "family": "addons"
+    },
+    {
+      "feature": "is_fiber_customer",
+      "coefficient": 0.33953322212809917,
+      "sign": "positive",
+      "abs_coefficient": 0.33953322212809917,
+      "odds_ratio": 1.4042919451494282,
+      "readable_label": "is fiber customer",
+      "family": "internet_services"
+    },
+    {
+      "feature": "fiber_without_online_security",
+      "coefficient": 0.07196860126197913,
+      "sign": "positive",
+      "abs_coefficient": 0.07196860126197913,
+      "odds_ratio": 1.074621601771938,
+      "readable_label": "Fiber customer without online security add-on",
+      "family": "internet_services"
+    },
+    {
+      "feature": "fiber_without_tech_support",
+      "coefficient": 0.028118319678640293,
+      "sign": "positive",
+      "abs_coefficient": 0.028118319678640293,
+      "odds_ratio": 1.0285173710671414,
+      "readable_label": "Fiber customer without tech support add-on",
+      "family": "internet_services"
+    },
+    {
+      "feature": "fiber_without_security_or_support",
+      "coefficient": -0.23403903068802506,
+      "sign": "negative",
+      "abs_coefficient": 0.23403903068802506,
+      "odds_ratio": 0.791330929102203,
+      "readable_label": "fiber without security or support",
+      "family": "internet_services"
+    },
+    {
+      "feature": "internet_without_security",
+      "coefficient": 0.14842550819109127,
+      "sign": "positive",
+      "abs_coefficient": 0.14842550819109127,
+      "odds_ratio": 1.1600063835820336,
+      "readable_label": "internet without security",
+      "family": "internet_services"
+    },
+    {
+      "feature": "internet_without_tech_support",
+      "coefficient": 0.17022400120630893,
+      "sign": "positive",
+      "abs_coefficient": 0.17022400120630893,
+      "odds_ratio": 1.185570390776374,
+      "readable_label": "internet without tech support",
+      "family": "internet_services"
+    },
+    {
+      "feature": "risk_m2m_electronic_check",
+      "coefficient": -0.055639148971558874,
+      "sign": "negative",
+      "abs_coefficient": 0.055639148971558874,
+      "odds_ratio": 0.9458803962283826,
+      "readable_label": "risk m2m electronic check",
+      "family": "payment"
+    },
+    {
+      "feature": "risk_new_customer_month_to_month",
+      "coefficient": 0.5224094711885089,
+      "sign": "positive",
+      "abs_coefficient": 0.5224094711885089,
+      "odds_ratio": 1.6860853333319235,
+      "readable_label": "Combined new-customer and month-to-month pattern",
+      "family": "risk_interactions"
+    },
+    {
+      "feature": "risk_new_customer_high_charge",
+      "coefficient": -0.0068868479937974104,
+      "sign": "negative",
+      "abs_coefficient": 0.0068868479937974104,
+      "odds_ratio": 0.9931368119984338,
+      "readable_label": "risk new customer high charge",
+      "family": "risk_interactions"
+    },
+    {
+      "feature": "risk_fiber_m2m",
+      "coefficient": -0.0244785076515622,
+      "sign": "negative",
+      "abs_coefficient": 0.0244785076515622,
+      "odds_ratio": 0.9758186613277148,
+      "readable_label": "risk fiber m2m",
+      "family": "internet_services"
+    },
+    {
+      "feature": "risk_fiber_m2m_electronic_check",
+      "coefficient": 0.011331095903570322,
+      "sign": "positive",
+      "abs_coefficient": 0.011331095903570322,
+      "odds_ratio": 1.0113955359328104,
+      "readable_label": "Fiber + month-to-month + electronic check pattern",
+      "family": "payment"
+    },
+    {
+      "feature": "risk_high_charge_without_support",
+      "coefficient": 0.02699857394199397,
+      "sign": "positive",
+      "abs_coefficient": 0.02699857394199397,
+      "odds_ratio": 1.0273663376784539,
+      "readable_label": "risk high charge without support",
+      "family": "risk_interactions"
+    },
+    {
+      "feature": "has_partner",
+      "coefficient": 0.022549332616815885,
+      "sign": "positive",
+      "abs_coefficient": 0.022549332616815885,
+      "odds_ratio": 1.0228054905912065,
+      "readable_label": "has partner",
+      "family": "other"
+    },
+    {
+      "feature": "has_dependents",
+      "coefficient": -0.02654115088436319,
+      "sign": "negative",
+      "abs_coefficient": 0.02654115088436319,
+      "odds_ratio": 0.9738079699518394,
+      "readable_label": "has dependents",
+      "family": "other"
+    },
+    {
+      "feature": "household_stability_score",
+      "coefficient": -0.001078518772585363,
+      "sign": "negative",
+      "abs_coefficient": 0.001078518772585363,
+      "odds_ratio": 0.998922062619753,
+      "readable_label": "household stability score",
+      "family": "household"
+    },
+    {
+      "feature": "no_partner_no_dependents",
+      "coefficient": 0.05662651191545949,
+      "sign": "positive",
+      "abs_coefficient": 0.05662651191545949,
+      "odds_ratio": 1.0582604888932186,
+      "readable_label": "no partner no dependents",
+      "family": "other"
+    },
+    {
+      "feature": "historical_revenue_proxy",
+      "coefficient": 0.14868821149258302,
+      "sign": "positive",
+      "abs_coefficient": 0.14868821149258302,
+      "odds_ratio": 1.1603111611200319,
+      "readable_label": "historical revenue proxy",
+      "family": "other"
+    },
+    {
+      "feature": "monthly_revenue_at_risk_proxy",
+      "coefficient": 0.17690515427779913,
+      "sign": "positive",
+      "abs_coefficient": 0.17690515427779913,
+      "odds_ratio": 1.1935178876926802,
+      "readable_label": "monthly revenue at risk proxy",
+      "family": "other"
+    },
+    {
+      "feature": "tenure_charge_interaction",
+      "coefficient": -0.42276841562822953,
+      "sign": "negative",
+      "abs_coefficient": 0.42276841562822953,
+      "odds_ratio": 0.6552303566532381,
+      "readable_label": "tenure charge interaction",
+      "family": "lifecycle"
+    }
+  ],
+  "top_churn_increasing": [
+    {
+      "feature": "risk_new_customer_month_to_month",
+      "coefficient": 0.5224094711885089,
+      "sign": "positive",
+      "abs_coefficient": 0.5224094711885089,
+      "odds_ratio": 1.6860853333319235,
+      "readable_label": "Combined new-customer and month-to-month pattern",
+      "family": "risk_interactions"
+    },
+    {
+      "feature": "internet_service_Fiber optic",
+      "coefficient": 0.33953322212809917,
+      "sign": "positive",
+      "abs_coefficient": 0.33953322212809917,
+      "odds_ratio": 1.4042919451494282,
+      "readable_label": "internet service Fiber optic",
+      "family": "internet_services"
+    },
+    {
+      "feature": "is_fiber_customer",
+      "coefficient": 0.33953322212809917,
+      "sign": "positive",
+      "abs_coefficient": 0.33953322212809917,
+      "odds_ratio": 1.4042919451494282,
+      "readable_label": "is fiber customer",
+      "family": "internet_services"
+    },
+    {
+      "feature": "monthly_charge_to_total_charge_ratio",
+      "coefficient": 0.33300180756260744,
+      "sign": "positive",
+      "abs_coefficient": 0.33300180756260744,
+      "odds_ratio": 1.3951498202881714,
+      "readable_label": "monthly charge to total charge ratio",
+      "family": "billing"
+    },
+    {
+      "feature": "streaming_movies_enabled",
+      "coefficient": 0.2711646411590085,
+      "sign": "positive",
+      "abs_coefficient": 0.2711646411590085,
+      "odds_ratio": 1.3114909780051078,
+      "readable_label": "streaming movies enabled",
+      "family": "addons"
+    },
+    {
+      "feature": "streaming_tv_enabled",
+      "coefficient": 0.2536025636215502,
+      "sign": "positive",
+      "abs_coefficient": 0.2536025636215502,
+      "odds_ratio": 1.2886595422972307,
+      "readable_label": "streaming tv enabled",
+      "family": "addons"
+    },
+    {
+      "feature": "monthly_charge_percentile",
+      "coefficient": 0.2341690652703245,
+      "sign": "positive",
+      "abs_coefficient": 0.2341690652703245,
+      "odds_ratio": 1.2638581486658815,
+      "readable_label": "monthly charge percentile",
+      "family": "billing"
+    },
+    {
+      "feature": "tenure_bucket",
+      "coefficient": 0.22552589700286693,
+      "sign": "positive",
+      "abs_coefficient": 0.22552589700286693,
+      "odds_ratio": 1.2529814821612735,
+      "readable_label": "tenure bucket",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "has_internet_service",
+      "coefficient": 0.22007679647629033,
+      "sign": "positive",
+      "abs_coefficient": 0.22007679647629033,
+      "odds_ratio": 1.246172428564064,
+      "readable_label": "has internet service",
+      "family": "internet_services"
+    },
+    {
+      "feature": "has_no_addons",
+      "coefficient": 0.1823660827976476,
+      "sign": "positive",
+      "abs_coefficient": 0.1823660827976476,
+      "odds_ratio": 1.2000534323939882,
+      "readable_label": "has no addons",
+      "family": "addons"
+    },
+    {
+      "feature": "monthly_revenue_at_risk_proxy",
+      "coefficient": 0.17690515427779913,
+      "sign": "positive",
+      "abs_coefficient": 0.17690515427779913,
+      "odds_ratio": 1.1935178876926802,
+      "readable_label": "monthly revenue at risk proxy",
+      "family": "other"
+    },
+    {
+      "feature": "internet_without_tech_support",
+      "coefficient": 0.17022400120630893,
+      "sign": "positive",
+      "abs_coefficient": 0.17022400120630893,
+      "odds_ratio": 1.185570390776374,
+      "readable_label": "internet without tech support",
+      "family": "internet_services"
+    },
+    {
+      "feature": "addon_count",
+      "coefficient": 0.1691486033168777,
+      "sign": "positive",
+      "abs_coefficient": 0.1691486033168777,
+      "odds_ratio": 1.1842961161792733,
+      "readable_label": "addon count",
+      "family": "addons"
+    },
+    {
+      "feature": "addon_adoption_ratio",
+      "coefficient": 0.1691486033168777,
+      "sign": "positive",
+      "abs_coefficient": 0.1691486033168777,
+      "odds_ratio": 1.1842961161792733,
+      "readable_label": "addon adoption ratio",
+      "family": "addons"
+    },
+    {
+      "feature": "is_loyal_customer",
+      "coefficient": 0.15879756852035634,
+      "sign": "positive",
+      "abs_coefficient": 0.15879756852035634,
+      "odds_ratio": 1.1721006525942355,
+      "readable_label": "Customer is in loyal/long tenure cohort",
+      "family": "lifecycle"
+    }
+  ],
+  "top_churn_decreasing": [
+    {
+      "feature": "monthly_charges",
+      "coefficient": -0.8374900992639825,
+      "sign": "negative",
+      "abs_coefficient": 0.8374900992639825,
+      "odds_ratio": 0.43279543493012584,
+      "readable_label": "monthly charges",
+      "family": "billing"
+    },
+    {
+      "feature": "tenure",
+      "coefficient": -0.4683815518830395,
+      "sign": "negative",
+      "abs_coefficient": 0.4683815518830395,
+      "odds_ratio": 0.626014621026117,
+      "readable_label": "tenure",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "tenure_charge_interaction",
+      "coefficient": -0.42276841562822953,
+      "sign": "negative",
+      "abs_coefficient": 0.42276841562822953,
+      "odds_ratio": 0.6552303566532381,
+      "readable_label": "tenure charge interaction",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "is_new_customer",
+      "coefficient": -0.25398559961605055,
+      "sign": "negative",
+      "abs_coefficient": 0.25398559961605055,
+      "odds_ratio": 0.7757029723866803,
+      "readable_label": "Customer is in the first six months of tenure",
+      "family": "lifecycle"
+    },
+    {
+      "feature": "fiber_without_security_or_support",
+      "coefficient": -0.23403903068802506,
+      "sign": "negative",
+      "abs_coefficient": 0.23403903068802506,
+      "odds_ratio": 0.791330929102203,
+      "readable_label": "fiber without security or support",
+      "family": "internet_services"
+    },
+    {
+      "feature": "internet_service_No",
+      "coefficient": -0.2200767964762927,
+      "sign": "negative",
+      "abs_coefficient": 0.2200767964762927,
+      "odds_ratio": 0.8024571697130828,
+      "readable_label": "internet service No",
+      "family": "internet_services"
+    },
+    {
+      "feature": "internet_service_DSL",
+      "coefficient": -0.1631524427881308,
+      "sign": "negative",
+      "abs_coefficient": 0.1631524427881308,
+      "odds_ratio": 0.8494616842362968,
+      "readable_label": "internet service DSL",
+      "family": "internet_services"
+    },
+    {
+      "feature": "contract_commitment_score",
+      "coefficient": -0.15546867892562746,
+      "sign": "negative",
+      "abs_coefficient": 0.15546867892562746,
+      "odds_ratio": 0.8560138877836978,
+      "readable_label": "contract: commitment score (one-hot indicator)",
+      "family": "contract"
+    },
+    {
+      "feature": "has_many_addons",
+      "coefficient": -0.15047638624159682,
+      "sign": "negative",
+      "abs_coefficient": 0.15047638624159682,
+      "odds_ratio": 0.8602980446377406,
+      "readable_label": "has many addons",
+      "family": "addons"
+    },
+    {
+      "feature": "total_charges_was_missing",
+      "coefficient": -0.14131745256343575,
+      "sign": "negative",
+      "abs_coefficient": 0.14131745256343575,
+      "odds_ratio": 0.8682136512962184,
+      "readable_label": "total charges was missing",
+      "family": "billing"
+    },
+    {
+      "feature": "contract_Two year",
+      "coefficient": -0.1339472594652803,
+      "sign": "negative",
+      "abs_coefficient": 0.1339472594652803,
+      "odds_ratio": 0.8746361921673873,
+      "readable_label": "contract: Two year (one-hot indicator)",
+      "family": "contract"
+    },
+    {
+      "feature": "is_two_year_contract",
+      "coefficient": -0.1339472594652803,
+      "sign": "negative",
+      "abs_coefficient": 0.1339472594652803,
+      "odds_ratio": 0.8746361921673873,
+      "readable_label": "is two year contract",
+      "family": "contract"
+    },
+    {
+      "feature": "is_long_term_contract",
+      "coefficient": -0.1339472594652803,
+      "sign": "negative",
+      "abs_coefficient": 0.1339472594652803,
+      "odds_ratio": 0.8746361921673873,
+      "readable_label": "is long term contract",
+      "family": "contract"
+    },
+    {
+      "feature": "multiple_lines_No",
+      "coefficient": -0.09691117019975495,
+      "sign": "negative",
+      "abs_coefficient": 0.09691117019975495,
+      "odds_ratio": 0.9076366277327559,
+      "readable_label": "multiple lines No",
+      "family": "other"
+    },
+    {
+      "feature": "paperless_billing_No",
+      "coefficient": -0.08571066198867498,
+      "sign": "negative",
+      "abs_coefficient": 0.08571066198867498,
+      "odds_ratio": 0.9178597645228019,
+      "readable_label": "paperless billing No",
+      "family": "billing"
+    }
+  ],
+  "feature_family_importance": {
+    "addons": 0.13882945814158468,
+    "billing": 0.20301426404949224,
+    "contract": 0.07976924916933452,
+    "household": 0.010187544701731584,
+    "internet_services": 0.2011271959420792,
+    "lifecycle": 0.1733840744886366,
+    "other": 0.10127907454176471,
+    "payment": 0.03531354707506075,
+    "risk_interactions": 0.05709559189031577
+  },
+  "notes": [
+    "Coefficients and odds ratios reflect model association on scaled features, not causal effects.",
+    "One-hot categories should be read relative to omitted baseline levels within each encoder group.",
+    "Logistic intercept (log-odds bias term): -0.6671",
+    "StandardScaler fitted during Model Training V1 affects coefficient scale vs raw inputs."
+  ],
+  "explanation_method": "shap_linear",
+  "created_at": "2026-08-09T13:20:28.296808+00:00"
+}

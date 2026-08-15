@@ -1,0 +1,48 @@
+{
+  "version": "risk-policy-v1.0.0",
+  "model_version": "model-training-v1.0.0",
+  "feature_set_version": "churn-features-v1.0.0",
+  "threshold": 0.24000000000000005,
+  "derivation": "Bands derived from validation probability distribution among customers at or above the selected threshold. Quantiles (33rd, 66th) of flagged validation scores define medium/high/critical boundaries.",
+  "levels": {
+    "low": {
+      "label": "low",
+      "probability_range": [
+        0.0,
+        0.24000000000000005
+      ],
+      "description": "Below intervention threshold; model association only."
+    },
+    "medium": {
+      "label": "medium",
+      "probability_range": [
+        0.24000000000000005,
+        0.5084409977457001
+      ],
+      "description": "At or above threshold but lower third of flagged validation scores."
+    },
+    "high": {
+      "label": "high",
+      "probability_range": [
+        0.5084409977457001,
+        0.7323734829737129
+      ],
+      "description": "Middle third of flagged validation scores."
+    },
+    "critical": {
+      "label": "critical",
+      "probability_range": [
+        0.7323734829737129,
+        1.0
+      ],
+      "description": "Top third of flagged validation scores on validation set."
+    }
+  },
+  "validation_flagged_count": 627,
+  "validation_quantiles_among_flagged": {
+    "q33": 0.5084409977457001,
+    "q66": 0.7323734829737129
+  },
+  "created_at": "2026-08-09T13:20:27.813735+00:00",
+  "validation_dataset_checksum": "509b3831904fe1e4ae8e6550001a7c139856a6be326f023dc533d228beea072d"
+}
